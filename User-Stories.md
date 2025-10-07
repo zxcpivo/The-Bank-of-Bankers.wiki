@@ -1,4 +1,4 @@
-**User Stories & Acceptance Criteria**
+# User Stories & Acceptance Criteria
 
 **Content**
 1. _As a user, I want to see my top 3 payees so I can send money fast._
