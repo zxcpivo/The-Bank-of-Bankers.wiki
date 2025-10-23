@@ -138,7 +138,8 @@ Success: User locates payee without excessive scrolling.
 ## 4) Information Architecture & Data
 
 ### 4.1 Sitemap / Navigation
-*(See Figma for diagram)*
+
+<img width="667" height="556" alt="image" src="https://github.com/user-attachments/assets/ec105fdf-b4f7-44a6-8ba5-bb477e9cc86a" />
 
 ### 4.2 Content / Data Model
 
