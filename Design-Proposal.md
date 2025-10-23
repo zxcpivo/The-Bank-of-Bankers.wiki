@@ -1,4 +1,4 @@
-![alt](url)# Team Design Document
+# Team Design Document
 
 **Course:** CSSD1161 — Communication & Teamwork in Software Development  
 **Team:** Bank of Bankers  
