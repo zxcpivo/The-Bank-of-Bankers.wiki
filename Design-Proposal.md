@@ -1,4 +1,4 @@
-# Team Design Document
+![alt](url)# Team Design Document
 
 **Course:** CSSD1161 — Communication & Teamwork in Software Development  
 **Team:** Bank of Bankers  
@@ -102,6 +102,15 @@ _Given_ I am in the transfer screen, _when_ I select an account, _then_ its bala
 
 ### 3.1 Figma Link
 [View Figma Prototype](https://www.figma.com/design/XzcYusCTFrGfKlpV0BgeC1/Bankers----?node-id=108-133&t=Ck4VZKli1RkBZWvm-1)
+
+<img width="822" height="613" alt="Screenshot 2025-10-22 205301" src="https://github.com/user-attachments/assets/9f47e254-f650-4e85-9563-a23e47c18e47" />
+
+<img width="851" height="641" alt="Screenshot 2025-10-22 205328" src="https://github.com/user-attachments/assets/8e138d48-e120-43c9-9e98-a072a0dcf95e" />
+
+<img width="634" height="571" alt="Screenshot 2025-10-22 205422" src="https://github.com/user-attachments/assets/11ec230f-61d2-4bd6-af0b-ff2a5a9fe83b" />
+
+<img width="629" height="580" alt="Screenshot 2025-10-22 205449" src="https://github.com/user-attachments/assets/90d85d1a-b293-4aa1-af14-20221246e774" />
+
 
 ### 3.2 Screen Inventory
 
