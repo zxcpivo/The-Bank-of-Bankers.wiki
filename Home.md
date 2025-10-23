@@ -6,3 +6,4 @@ Welcome! Use the links below:
 - [[Architecture]]
 - [[Data & Content]]
 - [[Risks & Constraints]]
+- [[Design Proposal]]
